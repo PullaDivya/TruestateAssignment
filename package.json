@@ -1,0 +1,12 @@
+{
+  "name": "truestate-root",
+  "private": true,
+  "scripts": {
+    "frontend": "npm --prefix ./frontend start",
+    "backend": "npm --prefix ./backend run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
